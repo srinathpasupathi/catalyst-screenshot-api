@@ -1,0 +1,15 @@
+{
+  "name": "catalyst-screenshot-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A website screenshot API on Catalyst by Zoho, with SmartBrowz, Stratus and Cache.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "devDependencies": {
+    "@zcatalyst/auth": "1.0.1",
+    "@zcatalyst/cache": "1.0.0",
+    "@zcatalyst/smartbrowz": "1.0.0",
+    "@zcatalyst/stratus": "1.1.1"
+  }
+}

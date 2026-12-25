@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "targets": ["screenshot_api"],
+    "source": "functions"
+  }
+}

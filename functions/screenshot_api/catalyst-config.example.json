@@ -1,0 +1,18 @@
+{
+  "deployment": {
+    "name": "screenshot_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "SCREENSHOT_API_KEY": "replace-with-a-long-random-value",
+      "STRATUS_BUCKET": "replace-with-your-bucket-name",
+      "ALLOWED_HOSTS": "example.com,*.example.com",
+      "LINK_TTL_SECONDS": "900",
+      "KEEP_HOURS": "24",
+      "MAX_IMAGE_MB": "10"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

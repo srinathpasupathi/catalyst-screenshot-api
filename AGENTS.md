@@ -25,7 +25,7 @@
 - Pass `{ scope: 'admin' }` to `zcAuth.init`. Always pass the app to the service class, so calls run with the scope you chose.
 - `takeScreenshot` returns a stream. Its types allow `jpeg` and `png` only.
 - The SDK calls have no timeout. `service.js` puts one deadline over all steps.
-- Cache keys have [50 characters at most, and an entry lives up to 48 hours](https://docs.catalyst.zoho.com/en/api/code-reference/cloud-scale/cache/insert-key-value-in-segment/).
+- By default, cache keys have [50 characters at most, and an entry lives up to 48 hours](https://docs.catalyst.zoho.com/en/api/code-reference/cloud-scale/cache/insert-key-value-in-segment/).
 - `putObject` returns nothing and throws on failure. `ttl` and `expiryIn` are strings.
 - `headObject` returns `false` for 400 and 403 as well as 404, unless you pass `throwErr: true`.
 - The SDK rejects API errors with plain objects (`statusCode`, `code`, `message`), not `Error` instances.

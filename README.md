@@ -138,7 +138,7 @@ A short `ALLOWED_HOSTS` list of websites you trust is the best protection in thi
 - **Identical requests at the same moment each take a picture.** Reuse starts when the first one is finished. The cost is an extra SmartBrowz call.
 - **`fullPage` has no height limit.** Only the file size is limited, and that is checked while the image arrives.
 - **After a 504, the browser may still be working.** The function stops waiting, but it can't cancel the call.
-- **An Advanced I/O function has [30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/) to answer.** This one stops at 25. The website has 6 seconds to start answering, and the browser gets 12 for the page to load. A page that is slower than that gives 422 or 502, and needs a job instead.
+- **An Advanced I/O function has [30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/) by default to answer.** This one stops at 25. The website has 6 seconds to start answering, and the browser gets 12 for the page to load. A page that is slower than that gives 422 or 502, and needs a job instead.
 - **On Node 20, `npm install` without exact versions gives you the wrong SDK.** The 1.x `@zcatalyst` packages need Node 22, so npm quietly picks an old 0.0.x release instead. The versions here are pinned, and a test checks them.
 - **A deploy replaces all environment variables of the function.** Keep the values in `catalyst-config.json`, not only in the console.
 - **The function URL is public.** The API key check in `index.js` is the only thing in front of it, and there is no rate limit.
@@ -157,6 +157,10 @@ Measured on 25 December 2026 in the Development environment, India data centre. 
 - **Run live**, with `example.com` and a sample page in the same project: PNG and JPEG, three window sizes and a full page, reuse and its age limit, redirects between public pages, websites that aren't on the list, slow pages, bad input, and the API key.
 - **Tested only locally**, with 37 automated tests: the refusal of private, loopback and link-local addresses, also behind a redirect or a DNS name, the image size limit, and what happens when Cache or Stratus fails. These tests run the real `@zcatalyst` packages against a fake network.
 - **Not tested:** what the managed browser can reach, `ALLOWED_HOSTS` set to `*`, websites with bot protection, the deletion of old pictures, and the Production environment.
+
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
 
 ## Related examples
 

@@ -41,3 +41,7 @@
 - Don't write that this prevents SSRF completely. The section "What this cannot stop" in README.md stays.
 - Log `code` and `message` only, never a whole error or request headers. They can hold credentials.
 - Never commit `catalyst-config.json`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

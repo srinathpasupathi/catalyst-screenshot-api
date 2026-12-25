@@ -1,4 +1,4 @@
-# Screenshot API
+# Screenshot API on Catalyst by Zoho
 
 An API that takes a picture of a website and returns a time-limited link to the image, built on Catalyst by Zoho.
 
@@ -157,6 +157,15 @@ Measured on 25 December 2026 in the Development environment, India data centre. 
 - **Run live**, with `example.com` and a sample page in the same project: PNG and JPEG, three window sizes and a full page, reuse and its age limit, redirects between public pages, websites that aren't on the list, slow pages, bad input, and the API key.
 - **Tested only locally**, with 37 automated tests: the refusal of private, loopback and link-local addresses, also behind a redirect or a DNS name, the image size limit, and what happens when Cache or Stratus fails. These tests run the real `@zcatalyst` packages against a fake network.
 - **Not tested:** what the managed browser can reach, `ALLOWED_HOSTS` set to `*`, websites with bot protection, the deletion of old pictures, and the Production environment.
+
+## Related examples
+
+- [catalyst-invoice-pdf-api](https://github.com/srinathpasupathi/catalyst-invoice-pdf-api): turn JSON into a stored PDF with an expiring link
+- [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
+- [catalyst-feature-flags](https://github.com/srinathpasupathi/catalyst-feature-flags): switch features on for some users without a deployment
+- [catalyst-file-share](https://github.com/srinathpasupathi/catalyst-file-share): share files by a link with an expiry and a download limit
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
 
 ## License
 
